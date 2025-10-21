@@ -1,0 +1,990 @@
+/* ======= HERO-SEKTION MED BAGGRUND ======= */
+.gridindex {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+}
+
+/* Mørk overlay for bedre læsbarhed */
+.gridindex::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+/* Sørg for at indhold er over overlay */
+.gridindex > * {
+  position: relative;
+  z-index: 2;
+}
+
+.gridindex h1 {
+  font-size: 5.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.gridindex h2 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  margin-bottom: 2rem;
+}
+
+.gridindex .knap {
+  display: inline-block;
+  border: 2px solid white;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-bottom: 8rem; /* Afstand til tekst nedenunder */
+  background-color: transparent;
+  z-index: 2;
+}
+
+.gridindex .knap:hover {
+  background-color: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+.gridindex p {
+  font-size: 0.95rem;
+  opacity: 0.95;
+  margin-top: 0;
+}
+
+/* ======= FRA PLANTE TIL KAFFEKOP SEKTION ======= */
+main > section:nth-of-type(2) {
+  text-align: center;
+  padding: 4rem 2rem 2rem 2rem;
+  background-color: white;
+}
+
+main > section:nth-of-type(2) h3 {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* ======= GRID CONTAINER FOR TEKST OG BILLEDER ======= */
+.indhold-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  padding: 2rem 4rem 4rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: white;
+}
+
+/* Venstre kolonne - tekst */
+.tekst-kolonne {
+  padding-right: 2rem;
+}
+
+.tekst-kolonne h4 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 2.5rem;
+  margin-bottom: 0.8rem;
+  color: #222;
+}
+
+.tekst-kolonne h4:first-child {
+  margin-top: 0;
+}
+
+.tekst-kolonne p {
+  line-height: 1.7;
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Højre kolonne - billeder */
+.billede-kolonne {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.billede-kolonne img {
+  width: 60%;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.scroll-indikator {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.scroll-indikator p {
+  margin-bottom: 0.5rem;
+}
+
+.pil-ned {
+  display: inline-block;
+  animation: bounce 2s infinite;
+}
+
+.pil-ned svg {
+  display: block;
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes scroll-fade {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scaleY(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 1024px) {
+  .indhold-container {
+    padding: 2rem;
+    gap: 3rem;
+  }
+
+  .gridindex h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .indhold-container {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+  }
+
+  .tekst-kolonne {
+    padding-right: 0;
+  }
+
+  .gridindex h1 {
+    font-size: 2rem;
+  }
+
+  .gridindex h2 {
+    font-size: 1rem;
+  }
+
+  nav ul {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+  }
+}
+
+/* =====Kaffevarianter====== */
+
+/* ======= HERO MED BAGGRUND ======= */
+.hero-kaffevarianter {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../images/baggrundkort.webp") center top/cover no-repeat;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-top: -80px;
+  padding-top: 120px;
+}
+
+.hero-kaffevarianter h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+/* Header skal være synlig over baggrund */
+body > header {
+  position: relative;
+  z-index: 10;
+  background-color: transparent;
+}
+
+/* Fjern mørk navigation styling */
+
+/* ======= INTRO SEKTION ======= */
+.intro-sektion {
+  background-color: white;
+  text-align: center;
+  padding: 4rem 2rem 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.intro-sektion h5 {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  font-weight: normal;
+  margin-bottom: 2rem;
+}
+
+.intro-sektion p {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0 0 1rem 0;
+}
+
+.pil-ned {
+  display: inline-block;
+  animation: bounce 2s infinite;
+}
+
+.pil-ned svg {
+  display: block;
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+/* ======= NAVIGATION GRID ======= */
+.kaffe-navigation {
+  background-color: white;
+  padding: 3rem 2rem 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  row-gap: 1.5rem;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.kaffe-navigation a {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  padding: 12px 30px;
+  text-decoration: none;
+  color: #333;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.kaffe-navigation a:hover {
+  background-color: #f5f5f5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ======= KAFFEVARIANT SEKTIONER ======= */
+.kaffe-indhold {
+  background-color: white;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.kaffe-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin-bottom: 6rem;
+  padding: 0 2rem;
+}
+
+.kaffe-item img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.kaffe-tekst {
+  position: relative;
+}
+
+.kaffe-tekst h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2rem;
+  color: #222;
+  position: relative;
+}
+
+.favorit-knap {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease;
+}
+
+.favorit-knap:hover {
+  transform: scale(1.1);
+}
+
+.favorit-knap svg {
+  width: 32px;
+  height: 32px;
+  stroke: #333;
+  fill: none;
+  stroke-width: 2;
+  transition: all 0.3s ease;
+}
+
+.favorit-knap.active svg {
+  fill: #e74c3c;
+  stroke: #e74c3c;
+}
+
+.favorit-knap:hover svg {
+  stroke: #e74c3c;
+}
+
+.kaffe-tekst p {
+  line-height: 2;
+  color: #555;
+  font-size: 1rem;
+}
+
+/* ======= SCROLL TIL TOP KNAP ======= */
+.scroll-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.scroll-top:hover {
+  transform: translateY(-3px);
+}
+
+.scroll-top svg {
+  width: 30px;
+  height: 30px;
+  stroke: #333;
+  stroke-width: 3;
+  fill: none;
+  transition: stroke 0.3s ease;
+}
+
+.scroll-top:hover svg {
+  stroke: #666;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 1024px) {
+  .kaffe-item {
+    gap: 3rem;
+    margin-bottom: 4rem;
+  }
+
+  .hero-kaffevarianter h1 {
+    font-size: 3rem;
+  }
+
+  .kaffe-tekst h3 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-kaffevarianter h1 {
+    font-size: 2rem;
+  }
+
+  .kaffe-item {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .kaffe-item:nth-child(even) {
+    direction: ltr;
+  }
+
+  .intro-sektion {
+    padding: 3rem 1.5rem;
+  }
+
+  .kaffe-navigation {
+    gap: 0.8rem;
+  }
+
+  .kaffe-navigation a {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+  }
+
+  .kaffe-tekst h3 {
+    font-size: 1.8rem;
+  }
+
+  .scroll-top {
+    width: 45px;
+    height: 45px;
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+}
+/* ==== NÆRMESTE KAFFEBAR ======= */
+
+.hero-kaffebar {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../images/baggrundkort.webp") center top/cover no-repeat;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-top: -80px;
+  padding-top: 120px;
+}
+
+.hero-kaffebar h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+/* ======= MAP SEKTION ======= */
+.map-sektion {
+  background-color: white;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Søgebar */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 15px 20px 15px 50px;
+  border: 2px solid #333;
+  border-radius: 30px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #666;
+}
+
+.search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  stroke: #333;
+}
+
+/* Kort container */
+.map-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+
+.map-placeholder {
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  border: 2px solid #333;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.map-pin {
+  width: 60px;
+  height: 60px;
+  fill: #5a5a4a;
+}
+
+/* ======= INFO SEKTION ======= */
+.info-sektion {
+  background-color: #e8e8e8;
+  padding: 3rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.info-logo {
+  flex-shrink: 0;
+}
+
+.info-logo img {
+  width: 80px;
+  height: auto;
+}
+
+.info-tekst h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+  color: #333;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 768px) {
+  .hero-kaffebar h1 {
+    font-size: 2rem;
+  }
+
+  .hero-kaffebar {
+    min-height: 30vh;
+  }
+
+  .map-placeholder {
+    height: 300px;
+  }
+
+  .info-sektion {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .search-bar input {
+    padding: 12px 20px 12px 45px;
+    font-size: 0.9rem;
+  }
+}
+
+/* =====TEST DIN VIDEN ===== */
+/* ======= HERO MED BAGGRUND ======= */
+.hero-quiz {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../images/baggrundkort.webp") center top/cover no-repeat;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-top: -80px;
+  padding-top: 120px;
+}
+
+.hero-quiz h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+/* ======= QUIZ SEKTION ======= */
+.quiz-sektion {
+  background-color: white;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.quiz-intro h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+/* Quiz grid */
+.quiz-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.quiz-card {
+  background-color: #f9f9f9;
+  border: 3px solid #5a5a4a;
+  border-radius: 8px;
+  padding: 3rem 2.5rem;
+  min-height: 400px;
+}
+
+.quiz-card h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.quiz-option input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #5a5a4a;
+}
+
+.quiz-option label {
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+}
+
+/* CTA sektion */
+.quiz-cta {
+  text-align: right;
+  padding-right: 2rem;
+  margin-bottom: 3rem;
+}
+
+.quiz-cta p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.cta-knap {
+  display: inline-block;
+  border: 2px solid #5a5a4a;
+  background-color: white;
+  color: #333;
+  padding: 12px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cta-knap:hover {
+  background-color: #5a5a4a;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Info sektion med lilla border */
+.info-bar {
+  border-top: 4px solid #8b7ba8;
+  padding: 3rem 2rem;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 1024px) {
+  .quiz-grid {
+    gap: 2rem;
+  }
+
+  .quiz-card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-quiz h1 {
+    font-size: 2rem;
+  }
+
+  .hero-quiz {
+    min-height: 30vh;
+  }
+
+  .quiz-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .quiz-card {
+    min-height: auto;
+  }
+
+  .quiz-cta {
+    text-align: center;
+    padding-right: 0;
+  }
+
+  .info-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .quiz-intro h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* ===== FAVORITTER ====== */
+
+/* ======= HERO MED BAGGRUND ======= */
+.hero-favoritter {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../images/baggrundkort.webp") center top/cover no-repeat;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-top: -80px;
+  padding-top: 120px;
+}
+
+.hero-favoritter h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+/* ======= FAVORITTER SEKTION ======= */
+.favoritter-sektion {
+  background-color: white;
+  padding: 6rem 2rem;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.favoritter-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Tom favoritter besked */
+.tom-favoritter {
+  text-align: center;
+}
+
+.tom-favoritter p {
+  font-size: 1.5rem;
+  color: #666;
+  margin: 0 0 2rem 0;
+}
+
+.cta-knap {
+  display: inline-block;
+  border: 2px solid #5a5a4a;
+  background-color: white;
+  color: #333;
+  padding: 12px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cta-knap:hover {
+  background-color: #5a5a4a;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Favorit grid */
+.favoritter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.favorit-item {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.favorit-item:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.favorit-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.favorit-info {
+  position: relative;
+}
+
+.favorit-info h3 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fjern-favorit {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease;
+}
+
+.fjern-favorit:hover {
+  transform: scale(1.1);
+}
+
+.fjern-favorit svg {
+  width: 28px;
+  height: 28px;
+  fill: #e74c3c;
+  stroke: #e74c3c;
+  stroke-width: 2;
+}
+
+.favorit-info p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.favorit-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 2px solid #333;
+  transition: color 0.3s ease;
+}
+
+.favorit-link:hover {
+  color: #666;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 768px) {
+  .hero-favoritter h1 {
+    font-size: 2rem;
+  }
+
+  .hero-favoritter {
+    min-height: 30vh;
+  }
+
+  .favoritter-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .tom-favoritter p {
+    font-size: 1.2rem;
+  }
+}

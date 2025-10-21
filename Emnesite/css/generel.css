@@ -1,0 +1,244 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: white;
+}
+
+/* Nulstil margin og padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Baggrund og generelt layout */
+body {
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+body.forside::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  background: url("../images/baggrund.webp") center/cover no-repeat;
+  z-index: -1;
+}
+
+/* ======= NAVIGATION ======= */
+header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 15px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) .hero-side h1 {
+  font-size: 2rem;
+}
+
+.hero-side {
+  min-height: 30vh;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 60px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: opacity 0.3s ease;
+}
+
+nav ul li a:hover {
+  opacity: 0.7;
+}
+
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease, left 0.3s ease;
+  transform: translateX(-50%);
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+  left: 50%;
+}
+
+nav ul li a:hover {
+  transform: scale(1.1);
+}
+
+nav ul li.logo img {
+  width: 40px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+nav ul li.logo img:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: #f3f1f0; /* mørk baggrund */
+  color: white;
+  padding: 20px 0;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center; /* centrerer vertikalt */
+  /* logo til venstre, tekst til højre */
+}
+
+.footerlogo img {
+  width: 50px;
+  height: auto;
+}
+
+.footertext p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(95, 75, 67, 1);
+}
+
+h1,
+h3,
+h4,
+h5 {
+  font-family: "Rubik", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* ======= BURGER MENU (MOBIL) ======= */
+
+/* Burger knap - skjult på desktop */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+  position: absolute;
+  right: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.burger-menu span {
+  width: 100%;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Burger animation når menu er åben */
+.burger-menu.active span:nth-child(1) {
+  transform: rotate(45deg) translate(8px, 8px);
+}
+
+.burger-menu.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Mobile menu overlay */
+.mobile-menu-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.mobile-menu-overlay.active {
+  opacity: 1;
+}
+
+.mobile-menu-overlay nav ul {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 3rem;
+}
+
+.mobile-menu-overlay nav ul li a {
+  font-size: 1.5rem;
+}
+
+.mobile-menu-overlay nav ul li.logo img {
+  width: 60px;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 768px) {
+  /* Skjul normal navigation på mobil */
+  header nav {
+    display: none;
+  }
+
+  /* Vis burger menu */
+  .burger-menu {
+    display: flex;
+  }
+
+  /* Vis mobile overlay når aktiv */
+  .mobile-menu-overlay {
+    display: block;
+  }
+
+  /* Header skal have plads til burger */
+  header {
+    position: relative;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

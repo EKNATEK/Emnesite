@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaffevarianter</title>
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  </head>
+  <script>
+    function toggleFavorit(button) {
+      button.classList.toggle("active");
+      // Her kan du senere tilføje kode til at gemme favoritter
+    }
+  </script>
+  <script>
+  function toggleMenu() {
+    const burger = document.querySelector('.burger-menu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    burger.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+    
+    // Prevent body scroll når menu er åben
+    if (mobileMenu.classList.contains('active')) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+  }
+</script>
+
+  
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+          <li><a href="testdinviden.html">Test din viden</a></li>
+          <li class="logo">
+            <a href="index.html">
+              <img src="images/menu Logo.svg" alt="Forside" />
+            </a>
+          </li>
+          <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+          <li><a href="favoritter.html">Favoritter</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger-menu" onclick="toggleMenu()" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu-overlay" id="mobileMenu" onclick="toggleMenu()">
+  <nav>
+    <ul>
+      <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+      <li><a href="testdinviden.html">Test din viden</a></li>
+      <li class="logo">
+        <a href="index.html">
+          <img src="images/menu Logo.svg" alt="Forside" />
+        </a>
+      </li>
+      <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+      <li><a href="favoritter.html">Favoritter</a></li>
+    </ul>
+  </nav>
+</div>
+    </header>
+
+    <section class="hero-kaffevarianter">
+      <h1>KAFFEVARIANTER</h1>
+    </section>
+
+
+    <main>
+      <!-- INTRO SEKTION -->
+      <section class="intro-sektion">
+        <h5>
+          Gætter du dig ofte frem, når du bestiller en kop kaffe? Bare rolig, du er ikke alene. Vores guide gør det nemt at skelne mellem alle de populære varianter, så du altid ved, hvad du vil have. Fra mild og cremet til stærk og intens - vi har
+          styr på det hele.
+        </h5>
+        <p>Bliv klogere</p>
+        <div class="pil-ned">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+      </section>
+
+      <!-- NAVIGATION GRID -->
+      <section class="kaffe-navigation">
+        <a href="#Caffe-Latte">Caffé Latte</a>
+        <a href="#Cappuccino">Cappuccino</a>
+        <a href="#Flat-White">Flat White</a>
+        <a href="#Cortado">Cortado</a>
+        <a href="#Macchiato">Macchiato</a>
+        <a href="#Espresso">Espresso</a>
+        <a href="#Americano">Americano</a>
+        <a href="#Lungo">Lungo</a>
+        <a href="#Filterkaffe">Filterkaffe</a>
+      </section>
+
+      <!-- KAFFE INDHOLD -->
+      <section class="kaffe-indhold">
+        <article class="kaffe-item" id="Espresso">
+          <img src="images/Espresso.webp" alt="Espresso" />
+          <div class="kaffe-tekst">
+            <h3>
+              Espresso
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Espresso er grundstenen i mange klassiske kaffedrikke som cappuccino, latte og flat white - men den kan også nydes helt alene. Den brygges ved højt tryk, hvor varmt vand presses hurtigt gennem den fintmalede kaffe. Resultatet er en
+              lille, koncentreret kop med en intens smag og en karakteristisk crema på toppen. Smagen afhænger af både kaffebønnerne og ristningsgraden: nogle espressoer er dybe og mørke med noter af chokolade, mens andre kan være mere frugtige og
+              syrlige. Uanset udtrykket er espressoen kendt for sin kraftige aroma og tætte fylde, som gør den til både en selvstændig oplevelse og det perfekte udgangspunkt for en lang række kaffedrikke.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Americano">
+          <img src="images/Americano.webp" alt="Americano" />
+          <div class="kaffe-tekst">
+            <h3>
+              Americano
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Americano er en enkel, men populær kaffedrik, der består af et espresso-shot tilsat varmt vand. På den måde får man en større kop kaffe med en mildere styrke end espresso, men stadig med den dybde og fylde, som kun espresso kan give.
+              Smagen minder om klassisk filterkaffe, men cremaen fra espressoen giver en blødere og mere rund mundfølelse. Americano er derfor et godt valg for dem, der ønsker en kaffeoplevelse, der kombinerer intensiteten fra espresso med letheden
+              fra filterkaffe.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Lungo">
+          <img src="images/Lungo.webp" alt="Lungo" />
+          <div class="kaffe-tekst">
+            <h3>
+              Lungo
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Lungo er en espresso, der brygges i længere tid end en traditionel espresso, hvilket giver en større kop kaffe. Den længere ekstraktion gør smagen lidt mere intens og fyldig end en americano, men mindre koncentreret end en almindelig
+              espresso. Navnet lungo, der betyder "lang" på italiensk, refererer til den forlængede bryggetid, som er kendetegnende for denne kaffetype.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Filterkaffe">
+          <img src="images/filterkaffe.webp" alt="Filterkaffe" />
+          <div class="kaffe-tekst">
+            <h3>
+              Filterkaffe
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Filterkaffe er en klassisk kaffetype, der kan brygges på mange forskellige måder, såsom dryp, stempelkande eller pour-over. Fælles for metoderne er, at varmt vand langsomt siver gennem det malede kaffe, hvilket ekstraherer smagen over
+              tid. I modsætning til espresso, hvor brygningen sker hurtigt under højt tryk, resulterer filterkaffe i en mildere, mere afrundet og ofte mere nuanceret smag.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Caffe-Latte">
+          <img src="images/Caffe latte.webp" alt="Caffé Latte" />
+          <div class="kaffe-tekst">
+            <h3>
+              Caffé Latte
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Caffé Latte er en af de mest kendte og elskede kaffetyper, faktisk måske den mest populære af dem alle. Den milde smag gør den til et hit blandt mange, også dem der normalt ikke drikker så meget kaffe. En latte består af én del espresso
+              og fire dele steamet mælk og serveres ofte i et højt glas.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Cappuccino">
+          <img src="images/Cappuccino.webp" alt="Cappuccino" />
+          <div class="kaffe-tekst">
+            <h3>
+              Cappuccino
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Cappuccino er en af de mest ikoniske italienske kaffedrikke og fast inventar på ethvert cafémenukort. Den laves med tre lige store dele: espresso, steamet mælk og et luftigt lag mælkeskum på toppen. Kombinationen giver en harmonisk
+              balance mellem den intense kaffesmag og den bløde, cremede fornemmelse fra mælken. I modsætning til en latte serveres cappuccino i en mindre kop, hvilket giver en mere koncentreret oplevelse.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Flat-White">
+          <img src="images/flat white.webp" alt="Flat White" />
+          <div class="kaffe-tekst">
+            <h3>
+              Flat White
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Flat White har sine rødder i Australien og New Zealand, men har siden spredt sig til caféer over hele verden, hvor den er blevet et favoritvalg blandt kaffeelskere. Den serveres typisk i en mindre kop end en latte, og basen er næsten
+              altid et dobbelt espresso-shot. Det giver en markant og intens kaffesmag, som dog balanceres af den silkebløde, steamede mælk med et tyndt lag mikroskum. I modsætning til cappuccino, hvor mælkeskummet er mere fyldigt, har en flat white
+              en glattere konsistens og en mere integreret smagsoplevelse. Den henvender sig til dem, der ønsker en cremet kaffeoplevelse med tydelig kaffesmag – hverken for mild eller for tung.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Cortado">
+          <img src="images/Cortado.webp" alt="Cortado" />
+          <div class="kaffe-tekst">
+            <h3>
+              Cortado
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Cortado er en kaffetype med oprindelse i Spanien, kendt for sin balance mellem espresso og mælk. Den består typisk af lige dele espresso og varm, let skummet mælk, hvilket giver en fyldig og afrundet smag uden den bitre intensitet, man
+              finder i en ren espresso. Cortado serveres ofte i et lille glas, så forholdet mellem kaffe og mælk tydeligt kan ses. Den er stærkere og mere koncentreret end mælkebaserede kaffevarianter som flat white, men blødere end en almindelig
+              espresso, hvilket gør den til et populært valg for dem, der ønsker en intens, men velafbalanceret kaffeoplevelse.
+            </p>
+          </div>
+        </article>
+
+        <article class="kaffe-item" id="Macchiato">
+          <img src="images/Macchiato.webp" alt="Macchiato" />
+          <div class="kaffe-tekst">
+            <h3>
+              Macchiato
+              <button class="favorit-knap" onclick="toggleFavorit(this)" aria-label="Tilføj til favoritter">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </h3>
+            <p>
+              Macchiato er en espresso-baseret kaffe, der stammer fra Italien. Navnet betyder "plettet" på italiensk og refererer til, at espressoen blot "plettes" med en lille smule mælk eller mælkeskum. Dette gør macchiatoen stærkere og mere
+              koncentreret end mælkebaserede kaffedrikke som latte eller cappuccino, samtidig med at den får en let blødhed fra mælken. Den serveres typisk i en lille kop, og fokus er på espressoens intense smag med kun en antydning af mælk.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- SCROLL TIL TOP KNAP -->
+    <button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <footer>
+      <span class="footer-container">
+        <!-- Logo -->
+        <span class="footerlogo">
+          <img src="images/Logo.svg" alt="Logo" />
+        </span>
+
+        <!-- Tekst -->
+        <span class="footertext">
+          <p>FRA ESPRESSO TIL CAPPUCCINO</p>
+        </span>
+      </span>
+    </footer>
+
+    <script>
+      function toggleFavorit(button) {
+        button.classList.toggle("active");
+        // Her kan du senere tilføje kode til at gemme favoritter
+      }
+    </script>
+  </body>
+</html>

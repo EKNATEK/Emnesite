@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nærmeste kaffebar</title>
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  </head>
+
+  <script>
+  function toggleMenu() {
+    const burger = document.querySelector('.burger-menu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    burger.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+    
+    // Prevent body scroll når menu er åben
+    if (mobileMenu.classList.contains('active')) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+  }
+</script>
+  <body>
+   <body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+        <li><a href="testdinviden.html">Test din viden</a></li>
+        <li class="logo">
+          <a href="index.html">
+            <img src="images/menu Logo.svg" alt="Forside" />
+          </a>
+        </li>
+        <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+        <li><a href="favoritter.html">Favoritter</a></li>
+      </ul>
+    </nav>
+
+      <!-- Burger menu knap (mobil) -->
+  <button class="burger-menu" onclick="toggleMenu()" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu-overlay" id="mobileMenu" onclick="toggleMenu()">
+  <nav>
+    <ul>
+      <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+      <li><a href="testdinviden.html">Test din viden</a></li>
+      <li class="logo">
+        <a href="index.html">
+          <img src="images/menu Logo.svg" alt="Forside" />
+        </a>
+      </li>
+      <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+      <li><a href="favoritter.html">Favoritter</a></li>
+    </ul>
+  </nav>
+</div>
+  </header>
+
+  <section class="hero-kaffebar">
+    <h1>DIN NÆRMESTE KAFFEBAR</h1>
+  </section>
+
+  <main>
+    <!-- MAP SEKTION -->
+    <section class="map-sektion">
+      <!-- Søgebar -->
+      <div class="search-container">
+        <div class="search-bar">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input type="text" placeholder="Søg efter kaffebar...">
+        </div>
+      </div>
+
+      <!-- Kort -->
+      <div class="map-container">
+        <div class="map-placeholder">
+          <svg class="map-pin" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SCROLL TIL TOP KNAP -->
+  <button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <footer>
+      <span class="footer-container">
+        <!-- Logo -->
+        <span class="footerlogo">
+          <img src="images/Logo.svg" alt="Logo" />
+        </span>
+
+        <!-- Tekst -->
+        <span class="footertext">
+          <p>FRA ESPRESSO TIL CAPPUCCINO</p>
+        </span>
+      </span>
+  </footer>
+</body>
+</html>

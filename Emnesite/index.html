@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fra espresso til cappuccino</title>
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <script>
+    function toggleMenu() {
+      const burger = document.querySelector('.burger-menu');
+      const mobileMenu = document.getElementById('mobileMenu');
+      
+      burger.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+      
+      // Prevent body scroll når menu er åben
+      if (mobileMenu.classList.contains('active')) {
+        document.body.style.overflow = 'hidden';
+      } else {
+        document.body.style.overflow = '';
+      }
+    }
+  </script>
+  </head>
+
+<button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</button>
+
+  <body class="forside">
+    <header>
+      <nav>
+        <ul>
+          <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+          <li><a href="testdinviden.html">Test din viden</a></li>
+
+          <li class="logo">
+            <a href="index.html">
+              <img src="images/menu Logo.svg" alt="Forside" />
+            </a>
+          </li>
+          <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+          <li><a href="favoritter.html">Favoritter</a></li>
+        </ul>
+      </nav>
+        <!-- Burger menu knap (mobil) -->
+  <button class="burger-menu" onclick="toggleMenu()" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu-overlay" id="mobileMenu" onclick="toggleMenu()">
+  <nav>
+    <ul>
+      <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+      <li><a href="testdinviden.html">Test din viden</a></li>
+      <li class="logo">
+        <a href="index.html">
+          <img src="images/menu Logo.svg" alt="Forside" />
+        </a>
+      </li>
+      <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+      <li><a href="favoritter.html">Favoritter</a></li>
+    </ul>
+  </nav>
+</div>
+    </header>
+    <main>
+      <section class="gridindex">
+        <h1>FRA ESPRESSO TIL CAPPUCCINO</h1>
+        <h2>Sådan skelner du mellem kaffevarianterne</h2>
+        <a href="kaffevarianter.html" class="knap">Klik her</a>
+        <div class="scroll-indikator">
+          <p>Nysgerrig på kaffe?</p>
+          <div class="pil-ned">
+            <svg width="30" height="20" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="5,5 15,15 25,5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h3>FRA PLANTE TIL KAFFEKOP</h3>
+      </section>
+
+      <section class="indhold-container">
+        <div class="tekst-kolonne">
+          <h4>Kaffeplantens oprindelse og voksested</h4>
+          <p>
+            Kaffe stammer fra Coffea-planten, der trives i det tropiske kaffebælte omkring ækvator. Her er klimaet varmt, fugtigt og stabilt, hvilket giver ideelle betingelser for dyrkning. Arabica er den mest udbredte art og kendt for sin bløde,
+            aromatiske smag med mange nuancer, mens Robusta er mere hårdfør, men giver en kraftigere og mere bitter kaffe, der ofte bruges i espresso og stærke blandinger.
+          </p>
+
+          <h4>Blomstring, bær og høst</h4>
+          <p>
+            Når planten blomstrer, udvikles røde kaffekirsebær, som hver indeholder to frø - de bønner vi senere drikker som kaffe. Mange steder plukkes bærrene i hånden, så kun de helt modne kommer med, hvilket sikrer kvaliteten. Andre steder bruges
+            maskiner, som er hurtigere, men mindre præcise.
+          </p>
+
+          <h4>Forarbejdning af kaffebærrene</h4>
+          <p>Efter høsten skal frugtkødet fjernes. Ved våd forarbejdning vaskes og gærer bærrene, hvilket giver en ren og let syrlig kaffe. Ved tør forarbejdning lægges de til soltørring i flere uger, hvilket giver en sødere og mere frugtig smag.</p>
+
+          <h4>Ristning af kaffebønnerne</h4>
+          <p>
+            De grønne bønner har endnu ingen duft eller smag, men under ristningen sker forvandlingen. Når bønnerne varmes op, frigives olier og sukkerstoffer karamelliseres, hvilket skaber komplekse aromaer. En lys ristning giver en frisk og syrlig
+            kaffe, mens en mørk fremhæver fylde og bitterhed.
+          </p>
+
+          <h4>Brygning af kaffe</h4>
+          <p>Inden kaffen kan drikkes, skal bønnerne males i den rette grad - groft til stempelkaffe, medium til filter og helt fint til espresso. Hvor groft eller fint malingen er, afgør hvor meget smag vandet kan trække ud af bønnerne.</p>
+
+          <h4>Kaffen i koppen</h4>
+          <p>
+            Til sidst ender kaffen i koppen, klar til at blive nydt. Nogle foretrækker den sort og intens, andre tilsætter mælk eller sukker, og mange vælger populære kaffedrikke som cappuccino, latte eller iskaffe. Uanset tilberedningen er kaffe
+            blevet en global drik, der både fungerer som daglig energikilde, socialt samlingspunkt og en kilde til nydelse verden over.
+          </p>
+        </div>
+
+        <div class="billede-kolonne">
+          <img src="images/j-m-JJeb7OHQ7a8-unsplash.webp" alt="Kaffeplante" />
+          <img src="images/projeto-cafe-gato-mourisco-_salGOxyB-I-unsplash.webp" alt="Kaffebær" />
+          <img src="images/reiseuhu-2GrRlrLReQc-unsplash.webp" alt="Kaffekop" />
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span class="footer-container">
+        <!-- Logo -->
+        <span class="footerlogo">
+          <img src="images/Logo.svg" alt="Logo" />
+        </span>
+
+        <!-- Tekst -->
+        <span class="footertext">
+          <p>FRA ESPRESSO TIL CAPPUCCINO</p>
+        </span>
+      </span>
+    </footer>
+  </body>
+</html>

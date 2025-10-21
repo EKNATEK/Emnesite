@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Favoritter</title>
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <script>
+      function toggleMenu() {
+        const burger = document.querySelector(".burger-menu");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        burger.classList.toggle("active");
+        mobileMenu.classList.toggle("active");
+
+        // Prevent body scroll når menu er åben
+        if (mobileMenu.classList.contains("active")) {
+          document.body.style.overflow = "hidden";
+        } else {
+          document.body.style.overflow = "";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+          <li><a href="testdinviden.html">Test din viden</a></li>
+          <li class="logo">
+            <a href="index.html">
+              <img src="images/menu Logo.svg" alt="Forside" />
+            </a>
+          </li>
+          <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+          <li><a href="favoritter.html">Favoritter</a></li>
+        </ul>
+      </nav>
+
+      <!-- Burger menu knap (mobil) -->
+      <button class="burger-menu" onclick="toggleMenu()" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Mobile menu overlay UDENFOR header -->
+    <div class="mobile-menu-overlay" id="mobileMenu" onclick="toggleMenu()">
+      <nav>
+        <ul>
+          <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+          <li><a href="testdinviden.html">Test din viden</a></li>
+          <li class="logo">
+            <a href="index.html">
+              <img src="images/menu Logo.svg" alt="Forside" />
+            </a>
+          </li>
+          <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+          <li><a href="favoritter.html">Favoritter</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <section class="hero-favoritter">
+      <h1>DINE FAVORITTER</h1>
+    </section>
+
+    <main>
+      <section class="favoritter-sektion">
+        <div class="favoritter-container">
+          <div class="tom-favoritter">
+            <p>Du har ingen valgte favoritter</p>
+            <a href="kaffevarianter.html" class="cta-knap">Find dine favoritter</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <!-- Logo -->
+        <div class="footerlogo">
+          <img src="images/Logo.svg" alt="Logo" />
+        </div>
+
+        <!-- Tekst -->
+        <div class="footertext">
+          <p>FRA ESPRESSO TIL CAPPUCCINO</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test din viden</title>
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  </head>
+
+  <script>
+  function toggleMenu() {
+    const burger = document.querySelector('.burger-menu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    burger.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+    
+    // Prevent body scroll når menu er åben
+    if (mobileMenu.classList.contains('active')) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+  }
+</script>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+          <li><a href="testdinviden.html">Test din viden</a></li>
+          <li class="logo">
+            <a href="index.html">
+              <img src="images/menu Logo.svg" alt="Forside" />
+            </a>
+          </li>
+          <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+          <li><a href="favoritter.html">Favoritter</a></li>
+        </ul>
+      </nav>
+
+        <!-- Burger menu knap (mobil) -->
+  <button class="burger-menu" onclick="toggleMenu()" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu-overlay" id="mobileMenu" onclick="toggleMenu()">
+  <nav>
+    <ul>
+      <li><a href="kaffevarianter.html">Kaffevarianter</a></li>
+      <li><a href="testdinviden.html">Test din viden</a></li>
+      <li class="logo">
+        <a href="index.html">
+          <img src="images/menu Logo.svg" alt="Forside" />
+        </a>
+      </li>
+      <li><a href="nærmestekaffebar.html">Din nærmeste kaffebar</a></li>
+      <li><a href="favoritter.html">Favoritter</a></li>
+    </ul>
+  </nav>
+</div>
+    </header>
+
+    <section class="hero-quiz">
+      <h1>TEST DIN VIDEN</h1>
+    </section>
+
+    <main>
+      <!-- QUIZ SEKTION -->
+      <section class="quiz-sektion">
+        <div class="quiz-intro">
+          <h2>Er du blevet kaffeekspert endnu?</h2>
+        </div>
+
+        <!-- Quiz Grid -->
+        <div class="quiz-grid">
+          <!-- Spørgsmål 1 -->
+          <div class="quiz-card">
+            <h3>Spørgsmål</h3>
+            <div class="quiz-options">
+              <div class="quiz-option">
+                <input type="radio" id="q1a1" name="question1" value="1" />
+                <label for="q1a1">Svar 1</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q1a2" name="question1" value="2" />
+                <label for="q1a2">Svar 2</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q1a3" name="question1" value="3" />
+                <label for="q1a3">Svar 3</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q1a4" name="question1" value="4" />
+                <label for="q1a4">Svar 4</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Spørgsmål 2 -->
+          <div class="quiz-card">
+            <h3>Spørgsmål</h3>
+            <div class="quiz-options">
+              <div class="quiz-option">
+                <input type="radio" id="q2a1" name="question2" value="1" />
+                <label for="q2a1">Svar 1</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q2a2" name="question2" value="2" />
+                <label for="q2a2">Svar 2</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q2a3" name="question2" value="3" />
+                <label for="q2a3">Svar 3</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q2a4" name="question2" value="4" />
+                <label for="q2a4">Svar 4</label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="quiz-cta">
+          <p>Stadig lidt usikker? Så tag et ekstra kig her</p>
+          <a href="kaffevarianter.html" class="cta-knap">Klik her</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- SCROLL TIL TOP KNAP -->
+    <button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <footer>
+      <span class="footer-container">
+        <!-- Logo -->
+        <span class="footerlogo">
+          <img src="images/Logo.svg" alt="Logo" />
+        </span>
+
+        <!-- Tekst -->
+        <span class="footertext">
+          <p>FRA ESPRESSO TIL CAPPUCCINO</p>
+        </span>
+      </span>
+    </footer>
+  </body>
+</html>
